@@ -92,6 +92,6 @@ a {
     </div>
   </section>  <section class="about">
   </section>  <footer>
-    <p>Instagram: <a href="https://instagram.com/llamarghini" target="_blank">@torqu3_</a></p>
+    <p>Instagram: <a href="https://instagram.com/llamarghini" target="_blank">@revm0ire</a></p>
     <p>© 2026 Zema</p>
   </footer></body>
