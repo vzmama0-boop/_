@@ -93,7 +93,7 @@ a {
       <img src="cina1.jpg" alt="photo 6">
       <img src="jdm 1.jpg" alt="photo 7">
       <img src="mclaren.jpg" alt="photo 8">
-       <img src="to.jpg" alt="photo 9">
+       <img src="kk.jpg" alt="photo 9">
        <img src="que.jpg" alt="photo 10">
        <img src="typo.jpg" alt="photo 11">
        <img src="lembu.jpg" alt="photo 12">
@@ -103,7 +103,7 @@ a {
        <img src="mc2.jpg" alt="photo 16">
        <img src="mc3.jpg" alt="photo 17">
        <img src="mc4.jpg" alt="photo 18">
-       <img src="mc5.jpg" alt="photo 19">         <img src="f12.webp" alt="photo 20">
+       <img src="mc5.jpg" alt="photo 19">         <img src="to.jpg" alt="photo 20">
     </div>
   </section>  <section class="about">
   </section>  <footer>
