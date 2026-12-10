@@ -80,7 +80,7 @@ a {
       <img src="mclaren.jpg" alt="photo 8">
        <img src="to.jpg" alt="photo 9">
        <img src="que.jpg" alt="photo 10">
-       <img src="m.jpg" alt="photo 11">
+       <img src="typo.jpg" alt="photo 11">
        <img src="lembu.jpg" alt="photo 12">
       <img src="n.jpg" alt="photo 13">
        <img src="rb.jpg" alt="photo 14">
