@@ -73,11 +73,11 @@ a {
       <img src="car 01.jpg" alt="Photo 1">
       <img src="car 02.jpg" alt="Photo 2">
       <img src="pop3.jpg" alt="Photo 3">
-      <img src="pop1.jpg" alt="Photo 4">
+      <img src="ota.jpg" alt="Photo 4">
       <img src="car 05.jpg" alt="photo 5">
       <img src="cina1.jpg" alt="photo 6">
       <img src="jdm 1.jpg" alt="photo 7">
-      <img src="cina3.jpg" alt="photo 8">
+      <img src="mclaren.jpg" alt="photo 8">
        <img src="to.jpg" alt="photo 9">
        <img src="que.jpg" alt="photo 10">
        <img src="yoh.jpg" alt="photo 11">
