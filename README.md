@@ -100,7 +100,7 @@ a {
       <img src="io1.jpg" alt="photo 13">
        <img src="rb.jpg" alt="photo 14">
        <img src="lambo.jpg" alt="photo 15">
-       <img src="mc2.jpg" alt="photo 16">
+       <img src="bpk.jpg" alt="photo 16">
        <img src="mc3.jpg" alt="photo 17">
        <img src="io2.jpg" alt="photo 18">
        <img src="mc5.jpg" alt="photo 19">         <img src="mc4.jpg" alt="photo 20">
