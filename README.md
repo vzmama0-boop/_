@@ -98,7 +98,7 @@ a {
        <img src="typo.jpg" alt="photo 11">
        <img src="lembu.jpg" alt="photo 12">
       <img src="io1.jpg" alt="photo 13">
-       <img src="rb.jpg" alt="photo 14">
+       <img src="io6.jpg" alt="photo 14">
        <img src="lambo.jpg" alt="photo 15">
        <img src="bpk.jpg" alt="photo 16">
        <img src="mc3.jpg" alt="photo 17">
