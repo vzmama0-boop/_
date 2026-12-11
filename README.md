@@ -91,7 +91,7 @@ a {
       <img src="ota.jpg" alt="Photo 4">
       <img src="car 05.jpg" alt="photo 5">
       <img src="jdm 1.jpg" alt="photo 6">
-      <img src="io3.jpg" alt="photo 7">
+      <img src="jir.jpg" alt="photo 7">
       <img src="mclaren.jpg" alt="photo 8">
        <img src="kk.jpg" alt="photo 9">
        <img src="que.jpg" alt="photo 10">
