@@ -11,7 +11,7 @@
     body{background-color:#0A0A0A;color:#fff;line-height:1.6;padding-top:60px;overflow-x:hidden}
     a{color:inherit;text-decoration:none}
 
-    /* TULISAN CHROME BERGERAK */
+    /* TULISAN CHROME BERGERAK - UNTUK DRAWER JE */
     .chrome-text{
       font-family:'Orbitron',sans-serif;font-weight:700;letter-spacing:1px;text-transform:uppercase;
       background:linear-gradient(110deg,#8A8A8A 0%,#FFFFFF 15%,#C0C0C0 30%,#6E6E6E 45%,#FFFFFF 55%,#D9D9D9 65%,#8A8A8A 80%,#FFFFFF 100%);
@@ -20,6 +20,13 @@
       animation:chromeMove 3.5s linear infinite;
     }
     @keyframes chromeMove{0%{background-position:250% 0}100%{background-position:-250% 0}}
+
+    /* CHROME TAK BERGERAK - UNTUK HEADER */
+    .chrome-static{
+      font-family:'Orbitron',sans-serif;font-weight:700;letter-spacing:1px;text-transform:uppercase;
+      background:linear-gradient(180deg,#FFFFFF 0%,#F2F2F2 18%,#C0C0C0 38%,#6E6E6E 50%,#E8E8E8 55%,#FFFFFF 68%,#8A8A8A 85%,#D9D9D9 100%);
+      -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+    }
 
     /* HEADER SAMA MACAM HOME PAGE */
     nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:12px 16px;background:#0A0A0A;border-bottom:1px solid #222;height:60px}
@@ -64,7 +71,7 @@
     .gallery img:hover{transform:scale(1.02);border-color:#C0C0C0}
 
     footer{text-align:center;padding:35px 20px;color:#888;font-size:12px;letter-spacing:1px;border-top:1px solid #222;line-height:2;position:relative;z-index:1}
-    footer a{background:linear-gradient(110deg,#8A8A8A,#FFFFFF,#C0C0C0,#FFFFFF);background-size:250% 100%;-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;animation:chromeMove 3.5s linear infinite;text-decoration:none;font-weight:800}
+    footer a{background:linear-gradient(180deg,#FFFFFF,#C0C0C0 50%,#8A8A8A);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;text-decoration:none;font-weight:800}
 
     .modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:100;align-items:center;justify-content:center;padding:16px}
     .modal.open{display:flex}
@@ -83,9 +90,9 @@
   <div class="chrome-wave wave2"></div>
 </div>
 
-<!-- HEADER SAMA MACAM HOME PAGE -->
+<!-- HEADER - ZEMA'S TAK BERGERAK -->
 <nav>
-<h1 class="chrome-text">Zema's</h1>
+<h1 class="chrome-static">Zema's</h1>
 <ul class="nav-links">
 <li><a onclick="openAbout()">About Me</a></li>
 </ul>
@@ -99,13 +106,12 @@
     <button class="drawer-close" onclick="closeDrawer()">✕</button>
   </div>
   <a href="https://vzmama0-boop.github.io/cars/" onclick="closeDrawer()">Home</a>
-  <a href="#gallery" onclick="closeDrawer()">Gallery</a>
   <a onclick="closeDrawer();openAbout()">About Me</a>
   <small>Built for the love of cars<br>© 2026 Zema</small>
 </div>
 
   <header>
-    <h1 class="chrome-text">Zema's</h1>
+    <h1 class="chrome-static">Zema's</h1>
     <p>Gallery</p>
     <div class="line"></div>
   </header>
