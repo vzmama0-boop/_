@@ -56,12 +56,12 @@ section {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
   gap: 14px;
+  align-items: start;
 }
 
 .gallery img {
   width: 100%;
-  aspect-ratio: 4/3;
-  object-fit: cover;
+  height: auto;
   border-radius: 0;
   display: block;
   border: 1px solid rgba(200,169,126,.15);
@@ -144,7 +144,7 @@ footer a {
     </div>
   </section>
   <footer>
-    <p>【entity-Instagram¦canonical_name=Instagram】: <a href="https://instagram.com/torqu3_" target="_blank">@torqu3_</a></p>
+    <p> Instagram: <a href="https://instagram.com/torqu3_" target="_blank">@torqu3_</a></p>
     <p>© 2026 Zema — Built for the love of cars</p>
   </footer>
 </body>
