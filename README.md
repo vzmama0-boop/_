@@ -114,7 +114,7 @@ footer a {
 <body>
   <a class="back-btn" href="https://vzmama0-boop.github.io/cars/">← Back to Home</a>
   <header>
-    <span>Automotive Visuals</span>
+    <span></span>
     <h1>Zema's</h1>
     <p>Gallery</p>
     <div class="line"></div>
