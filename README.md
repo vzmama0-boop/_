@@ -1,13 +1,14 @@
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Inter:wght@400;700;800&display=swap" rel="stylesheet">
 <style>
     * {
       margin: 0;
       padding: 0;
       box-sizing: border-box;
-      font-family: Arial, Helvetica, sans-serif;
+      font-family: 'Inter', Arial, Helvetica, sans-serif;
     }
 body {
-  background-color: #1A120E;
-  color: #EDE6DF;
+  background-color: #0A0A0A;
+  color: #fff;
   line-height: 1.6;
 }
 
@@ -16,33 +17,31 @@ header {
   text-align: center;
 }
 
-header span {
-  font-size: 11px;
-  letter-spacing: 4px;
-  color: #C8A97E;
-  text-transform: uppercase;
-}
-
 header h1 {
-  font-family: Georgia, 'Times New Roman', serif;
+  font-family: 'Orbitron', sans-serif;
   font-size: 3.2rem;
-  font-weight: 400;
+  font-weight: 900;
   letter-spacing: 2px;
+  text-transform: uppercase;
   margin: 12px 0 8px;
-  color: #F5EEE6;
+  background: linear-gradient(180deg,#FFFFFF 0%,#F2F2F2 18%,#C0C0C0 38%,#6E6E6E 50%,#E8E8E8 55%,#FFFFFF 68%,#8A8A8A 85%,#D9D9D9 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
 }
 
 header p {
-  color: #A99A8D;
+  color: #999;
   font-size: 13px;
   letter-spacing: 3px;
   text-transform: uppercase;
+  font-weight: 800;
 }
 
 header .line {
-  width: 50px;
-  height: 1px;
-  background: #C8A97E;
+  width: 60px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #C0C0C0, #FFFFFF, #8A8A8A, transparent);
   margin: 22px auto 0;
 }
 
@@ -64,57 +63,51 @@ section {
   height: auto;
   border-radius: 0;
   display: block;
-  border: 1px solid rgba(200,169,126,.15);
-  transition: transform .6s ease, border-color .4s ease, filter .4s ease;
-  filter: brightness(.95);
+  border: 1px solid #222;
+  transition: transform .3s ease, border-color .3s ease;
 }
 
 .gallery img:hover {
   transform: scale(1.02);
-  border-color: rgba(200,169,126,.6);
-  filter: brightness(1.05);
+  border-color: #C0C0C0;
 }
 
 footer {
   text-align: center;
   padding: 35px 20px;
-  color: #A99A8D;
+  color: #888;
   font-size: 12px;
   letter-spacing: 1px;
-  border-top: 1px solid #2E211B;
+  border-top: 1px solid #222;
   line-height: 2;
 }
 
 footer a {
-  color: #C8A97E;
+  background: linear-gradient(180deg,#FFFFFF,#C0C0C0 50%,#8A8A8A);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
   text-decoration: none;
-  font-weight: 700;
+  font-weight: 800;
 }
 
 .back-btn {
   display: inline-block;
   margin: 18px 0 0 18px;
-  background: transparent;
-  color: #C8A97E !important;
+  background: linear-gradient(180deg,#FFFFFF 0%,#D9D9D9 40%,#A8A8A8 100%);
+  color: #111 !important;
   padding: 10px 16px;
-  border: 1px solid #C8A97E;
+  border: 1px solid #888;
   border-radius: 0;
-  font-weight: 700;
+  font-weight: 800;
   font-size: 12px;
   letter-spacing: 1px;
   text-transform: uppercase;
-  transition: .3s;
-}
-
-.back-btn:hover {
-  background: #C8A97E;
-  color: #1A120E !important;
 }
 </style>
 <body>
   <a class="back-btn" href="https://vzmama0-boop.github.io/cars/">← Back to Home</a>
   <header>
-    <span></span>
     <h1>Zema's</h1>
     <p>Gallery</p>
     <div class="line"></div>
