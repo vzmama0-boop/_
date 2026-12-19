@@ -141,7 +141,7 @@
     </div>
   </section>
   <footer>
-    <p> Instagram: <a href="https://instagram.com/torqu3_" target="_blank">@spok6s</a></p>
+    <p> Instagram: <a href="https://instagram.com/spok6s" target="_blank">@spok6s</a></p>
     <p>© 2026 Zema — Built for the love of cars</p>
   </footer>
 
